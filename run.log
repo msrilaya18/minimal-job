@@ -1,0 +1,10 @@
+2026-05-19 13:12:24,487 - INFO - Job start timestamp: 2026-05-19 07:42:24
+2026-05-19 13:12:24,489 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-05-19 13:12:24,538 - ERROR - Job end with error: Missing required column: 'close'
+2026-05-19 13:14:40,492 - INFO - Job start timestamp: 2026-05-19 07:44:40
+2026-05-19 13:14:40,494 - INFO - Config loaded + validated (seed=42, window=5, version=v1)
+2026-05-19 13:14:40,507 - INFO - Rows loaded: 10000
+2026-05-19 13:14:40,507 - INFO - Processing step: Computing rolling mean (window=5)
+2026-05-19 13:14:40,512 - INFO - Processing step: Generating binary signal
+2026-05-19 13:14:40,513 - INFO - Metrics summary: signal_rate=0.4989, latency_ms=21
+2026-05-19 13:14:40,514 - INFO - Job end: success
